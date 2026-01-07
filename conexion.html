@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONNEXION</title>
+    <style>
+    section{
+      width: 50%;
+      border: 1px solid;
+      margin-left: 25%;
+      border-radius: 4px;
+    }
+    h4{
+        text-align: center;
+        padding: 20px;
+        background-color: lightgray;
+    }
+    #infos{
+        padding: 15px;
+        background-color: rgb(154, 195, 212);
+        color: rgba(15, 15, 242, 0.815);
+        margin: 5px;
+        border-radius: 5px;
+    }
+
+    input{
+        width: 70%;
+        margin: 20px;
+        padding: 10px;
+    }
+    .liens{
+        background-color: aliceblue;
+        padding: 15px;
+    }
+    form{
+        padding: 30px;
+    }
+
+    .btn{
+       margin-left: 80%;
+    }
+     button{ 
+        padding: 6px;
+        color: white;  
+        border-radius: 5px;
+    }
+    .btn button{
+        background-color: aqua;
+        border-color: aqua;
+    }
+    .mp {
+        background-color: rgb(220, 175, 24);
+        border-color: rgb(223, 153, 41);
+    }
+    .verif {
+        background-color: rgb(47, 60, 209);
+        border-color: rgb(80, 100, 249);
+    }
+    
+    
+    </style>
+</head>
+<body>
+    <section>
+        <h4>Espace etudiants</h4>
+        <div id="infos">
+             Vueillez renseigner le nom d'utilisateur et le mot de passe
+        </div>
+         <form>
+                <div>
+                    <input type="text" name="nom" placeholder="Nom d'utilisateur">
+                </div>
+                <div>
+                    <input type="password" name="mp" placeholder="Mot de passe">
+                </div>
+                <div class="btn">
+                    <button>Se connecter</button>
+                </div>
+         </form>
+         <div class="liens">
+            <button class="mp">Mot de passe oublie ?</button>
+            <button class="verif">Verifier autorisation ?</button>
+            <a href="compte.html">Creer un compte</a>
+         </div>
+
+    </section>
+</body>
+</html>

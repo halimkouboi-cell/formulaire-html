@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Création de compte UCAD</title>
+  <style>
+    
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8; /* fond bleu clair */
+    }
+
+    
+    section {
+      display: flex;
+      justify-content: center; /* centre horizontalement */
+      align-items: center;     /* centre verticalement */
+      height: 100vh;
+      padding-top: 50px;
+    }
+
+   
+    .container {
+      background-color: white;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 600px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 90%;
+      border: #0288d1;
+    }
+
+    
+    .titre {
+      background-color: #3f51b5;
+      color: white;
+      font-weight: bold;
+      text-align: center;
+      padding: 15px ;
+      border-radius: 8px;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+
+   
+    .infos ul {
+      color: #e53935;
+      margin-left: 20px;
+      margin-bottom: 20px;
+    }
+
+    
+    .ligne {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 15px;
+      width: 100%;
+    }
+
+    
+    .ligne label {
+      width: 230px;
+      text-align: right;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .ligne input,
+    .ligne select {
+      width: 350px;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+     
+      box-shadow: 0 0 4px rgba(63,81,181,0.2);
+      transition: 0.3s;
+    }
+
+    
+    .ligne input:focus,
+    .ligne select:focus {
+      border-color: #3f51b5;
+      box-shadow: 0 0 8px rgba(63,81,181,0.4);
+      outline: none;
+    }
+
+  
+    .captcha-zone {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .captcha-img {
+      background-color: #e0e0e0;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .regenerer {
+      background-color: #03a9f4;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .regenerer:hover {
+      background-color: #0288d1;
+    }
+
+    .regenerer:active {
+      box-shadow: 0 0 6px #03a9f4;
+      outline: none;
+    }
+
+    
+    .actions {
+      text-align: center;
+      margin-top: 25px;
+      width: 100%;
+    }
+
+    .valider {
+      background-color: #4caf50;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .valider:hover {
+      background-color: #43a047;
+    }
+
+    .annuler {
+      background-color: #f44336;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .annuler:hover {
+      background-color: #e53935;
+    }
+  </style>
+</head>
+<body>
+
+<section>
+  <div class="container">
+    
+    <div class="titre">
+      Création de votre compte
+    </div>
+
+    
+    <div class="infos">
+      <ul>
+        <li>Tous les champs sont obligatoires</li>
+        <li>Le mot de passe doit contenir 8 caractères minimum avec un mélange de chiffres et de lettres.</li>
+      </ul>
+    </div>
+
+    
+    <form>
+      <div class="ligne">
+        <label>Type d'identifiant :</label>
+        <select>
+          <option>Numéro Carte d'étudiant</option>
+          <option>CNI / Passeport</option>
+           <option>Numéro table</option>
+            <option>INE</option>
+        </select>
+      </div>
+
+      <div class="ligne">
+        <label>Votre identifiant :</label>
+        <input type="text" placeholder="Votre numéro de carte d'étudiant">
+      </div>
+
+      <div class="ligne">
+        <label>Nom :</label>
+        <input type="text" placeholder="Nom de famille">
+      </div>
+
+      <div class="ligne">
+        <label>Prénoms :</label>
+        <input type="text" placeholder="Prénoms">
+      </div>
+
+      <div class="ligne">
+        <label>Mot de passe :</label>
+        <input type="password" placeholder="Créer un mot de passe">
+      </div>
+
+      <div class="ligne">
+        <label>Confirmation mot de passe :</label>
+        <input type="password" placeholder="Confirmer le mot de passe">
+      </div>
+
+      <div class="ligne">
+        <label>E-mail personnel :</label>
+        <input type="email" placeholder="E-mail">
+      </div>
+
+      <div class="ligne">
+        <label>Captcha :</label>
+        <div class="captcha-zone">
+          <button type="button" class="regenerer">Régénérer</button>
+          <div class="captcha-img">XXXXX</div>
+        </div>
+      </div>
+
+      <div class="ligne">
+        <label></label>
+        <input type="text" placeholder="Saisissez le captcha">
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="valider">Valider</button>
+        <button type="reset" class="annuler">Annuler</button>
+      </div>
+    </form>
+
+  </div>
+</section>
+
+</body>
+</html>
